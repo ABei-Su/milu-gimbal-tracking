@@ -1,13 +1,17 @@
-# 麋鹿识别与双轴无刷云台跟随 · MaixCAM2
+![Gimbal Tracking · MaixCAM2   /   F32C](.github/overview.svg)
 
-MaixCAM2 视觉识别 + WHEELTEC F32C 双轴无刷电机控制项目，包含麋鹿检测、热成像实验版，以及已封板的人脸跟随 v1.0。
+# 麋鹿识别与双轴无刷云台跟随
+
+用 MaixCAM2 识别目标，驱动双轴云台跟随。人脸跟随、麋鹿识别和热成像各有独立入口，部署前先选对版本。
+
+**[人脸跟随](person_follow_test/README.md)　 · 　[麋鹿原型](PROJECT_README.md)　 · 　[热成像](thermal_version/README.md)**
 
 ## 运行哪个版本
 | 目录 | 用途 | 入口与状态 |
 | --- | --- | --- |
-| `person_follow_test/` | **人脸识别与云台跟随 v1.0** | MaixVision 打开整个目录，运行项目；入口 `main.py`；已有用户实机反馈 |
-| 仓库根目录 | 原麋鹿识别与云台控制原型 | `main.py`，默认 observe；详细说明见 [原项目说明](PROJECT_README.md) |
-| `thermal_version/` | MLX90640 热成像组合实验版 | 见该目录 README，硬件验收状态以其文档为准 |
+| `person_follow_test/` | **人脸识别与云台跟随 v1.0** | MaixVision 打开[人脸版目录](person_follow_test/README.md)，运行项目；入口 `main.py`；已有用户实机反馈 |
+| 仓库根目录 | 原麋鹿识别与云台控制原型 | `main.py`，默认 observe；先核对[硬件契约](docs/hardware-contract.md)和[原项目说明](PROJECT_README.md) |
+| `thermal_version/` | MLX90640 热成像组合实验版 | 见[热成像版说明](thermal_version/README.md)，硬件验收状态以其文档为准 |
 | `trained_model/` | 700 多张人工标注图训练的新麋鹿模型 | PT/ONNX 已评估，尚需 AX 编译；**未接替原程序的模型** |
 
 ## 人脸云台跟随 v1.0（当前实机使用版）

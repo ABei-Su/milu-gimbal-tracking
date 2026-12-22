@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 232" role="img" aria-label="Gimbal Tracking">
+<title>Gimbal Tracking</title>
+<style>:root{--bg:#0c1928;--ink:#f5f8fc;--accent:#71DEC9}
+.bg,.face{fill:var(--bg,#0c1928)} .accent,.solid{fill:var(--accent,#71DEC9)} .line{stroke:var(--accent,#71DEC9)} .title{fill:var(--ink,#f5f8fc)}</style>
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" class="accent" opacity=".23"/></pattern></defs>
+<rect width="1100" height="232" rx="20" class="bg"/>
+<rect x="610" y="12" width="472" height="208" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif"><rect x="49" y="43" width="26" height="4" class="accent"/>
+<text x="90" y="51" class="accent" font-size="16" font-weight="bold" letter-spacing="3">EDGE VISION</text>
+<text x="46" y="135" class="title" font-weight="bold" font-size="68" letter-spacing="-2">Gimbal Tracking</text>
+<text x="50" y="188" class="accent" font-family="Consolas,monospace" font-size="21" letter-spacing="1.5">MaixCAM2   /   F32C</text></g>
+<g transform="translate(847 116)" fill="none" class="line" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"><circle cx="0" cy="0" r="22" /><circle cx="0" cy="0" r="56" /><path d="M-89 -51V8Q-89 76 0 76Q89 76 89 8V-51M-130 0H-57M57 0H130M0 -79V-33M0 33V57" /><rect x="-151" y="-18" width="22" height="36" rx="6"/><rect x="129" y="-18" width="22" height="36" rx="6"/><circle cx="0" cy="0" r="6" class="solid"/></g></svg>
